@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة سعيد عبدالله للمحاسبة</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #1a5f3f 0%, #0d4d33 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+        
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.05);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+        }
+        
+        .saudi-pattern {
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(26, 95, 63, 0.03) 10px, rgba(26, 95, 63, 0.03) 20px);
+        }
+        
+        .gold-accent {
+            color: #d4af37;
+        }
+        
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="scroll-smooth">
+  <div class="w-full min-h-full"><!-- Header with Saudi Green Gradient -->
+   <header class="gradient-bg text-white py-8 px-6 shadow-lg">
+    <div class="max-w-6xl mx-auto">
+     <div class="flex items-center justify-between mb-6">
+      <div class="flex items-center gap-4">
+       <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center">
+        <svg class="w-10 h-10" fill="#1a5f3f" viewbox="0 0 24 24"><path d="M21 8c0-1.1-.9-2-2-2h-3.17l-1.24-1.35c-.37-.41-.91-.65-1.47-.65H9.88c-.56 0-1.1.24-1.47.65L7.17 6H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8zm-9 9c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z" /> <circle cx="12" cy="13" r="2.5" />
+        </svg>
+       </div>
+       <div>
+        <h1 id="owner-name" class="text-3xl font-bold mb-1">سعيد عبدالله</h1>
+        <p id="tagline" class="text-lg opacity-95">محاسب قانوني معتمد</p>
+       </div>
+      </div>
+      <div class="text-center">
+       <div class="gold-accent text-5xl mb-2">
+        ⭐
+       </div>
+       <p class="text-sm opacity-90">خدمات معتمدة</p>
+      </div>
+     </div>
+     <div class="text-center mt-8">
+      <h2 class="text-2xl font-semibold mb-3">حلول محاسبية وتجارية متكاملة</h2>
+      <p class="text-lg opacity-90 max-w-3xl mx-auto">نقدم لكم أفضل الخدمات المحاسبية والاستشارات التجارية بمعايير احترافية عالية تتوافق مع متطلبات السوق السعودي</p>
+     </div>
+    </div>
+   </header><!-- Services Section -->
+   <section class="py-16 px-6 saudi-pattern">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="text-4xl font-bold text-center mb-4 text-gray-800">خدماتنا المتميزة</h2>
+     <div class="w-24 h-1 bg-gradient-to-r from-green-700 to-green-500 mx-auto mb-12"></div>
+     <div class="grid md:grid-cols-3 gap-8"><!-- Service 1 -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 card-hover border-t-4 border-green-600">
+       <div class="flex justify-center mb-6">
+        <svg class="feature-icon" fill="#1a5f3f" viewbox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z" />
+        </svg>
+       </div>
+       <h3 id="service-1-title" class="text-2xl font-bold mb-4 text-center text-gray-800">المحاسبة المالية</h3>
+       <ul class="text-gray-600 space-y-3 text-lg">
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>إعداد القوائم المالية</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>التسويات المحاسبية</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>إدارة الحسابات اليومية</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>تحليل الأداء المالي</span></li>
+       </ul>
+      </div><!-- Service 2 -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 card-hover border-t-4 border-green-600">
+       <div class="flex justify-center mb-6">
+        <svg class="feature-icon" fill="#1a5f3f" viewbox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zM6 20V4h7v5h5v11H6zm2-4h8v2H8v-2zm0-3h8v2H8v-2zm0-3h5v2H8v-2z" />
+        </svg>
+       </div>
+       <h3 id="service-2-title" class="text-2xl font-bold mb-4 text-center text-gray-800">الاستشارات الضريبية</h3>
+       <ul class="text-gray-600 space-y-3 text-lg">
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>استشارات ضريبة القيمة المضافة</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>إعداد الإقرارات الضريبية</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>التخطيط الضريبي</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>حل المنازعات الضريبية</span></li>
+       </ul>
+      </div><!-- Service 3 -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 card-hover border-t-4 border-green-600">
+       <div class="flex justify-center mb-6">
+        <svg class="feature-icon" fill="#1a5f3f" viewbox="0 0 24 24"><path d="M9 11H7v2h2v-2zm4 0h-2v2h2v-2zm4 0h-2v2h2v-2zm2-7h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v11z" />
+        </svg>
+       </div>
+       <h3 id="service-3-title" class="text-2xl font-bold mb-4 text-center text-gray-800">التدقيق والمراجعة</h3>
+       <ul class="text-gray-600 space-y-3 text-lg">
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>التدقيق الداخلي والخارجي</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>مراجعة الأنظمة المالية</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>تقييم المخاطر المالية</span></li>
+        <li class="flex items-start gap-2"><span class="text-green-600 text-xl">✓</span> <span>إعداد التقارير التفصيلية</span></li>
+       </ul>
+      </div>
+     </div>
+    </div>
+   </section><!-- Additional Services -->
+   <section class="py-16 px-6 bg-gradient-to-b from-white to-gray-50">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">خدمات إضافية متخصصة</h2>
+     <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-xl shadow-md p-6 border-r-4 border-green-600">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl">
+         📊
+        </div>
+        <div>
+         <h4 class="text-xl font-bold mb-2 text-gray-800">دراسات الجدوى الاقتصادية</h4>
+         <p class="text-gray-600">إعداد دراسات شاملة لتقييم المشاريع التجارية والاستثمارية</p>
+        </div>
+       </div>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-6 border-r-4 border-green-600">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl">
+         💼
+        </div>
+        <div>
+         <h4 class="text-xl font-bold mb-2 text-gray-800">استشارات الشركات الناشئة</h4>
+         <p class="text-gray-600">دعم ريادي الأعمال في تأسيس وإدارة الشركات الجديدة</p>
+        </div>
+       </div>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-6 border-r-4 border-green-600">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl">
+         🏢
+        </div>
+        <div>
+         <h4 class="text-xl font-bold mb-2 text-gray-800">إعداد الميزانيات</h4>
+         <p class="text-gray-600">تخطيط مالي دقيق ووضع ميزانيات تقديرية للشركات</p>
+        </div>
+       </div>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-6 border-r-4 border-green-600">
+       <div class="flex items-start gap-4">
+        <div class="text-4xl">
+         📈
+        </div>
+        <div>
+         <h4 class="text-xl font-bold mb-2 text-gray-800">التحليل المالي المتقدم</h4>
+         <p class="text-gray-600">تحليل شامل للبيانات المالية وتقديم التوصيات الاستراتيجية</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Why Choose Us -->
+   <section class="py-16 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+     <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">لماذا تختار خدماتنا؟</h2>
+     <div class="grid md:grid-cols-4 gap-6 text-center">
+      <div class="bg-white rounded-xl p-6 shadow-md">
+       <div class="text-5xl mb-3">
+        🎓
+       </div>
+       <h4 class="text-xl font-bold mb-2 text-gray-800">خبرة واسعة</h4>
+       <p class="text-gray-600">سنوات من الخبرة في المجال المحاسبي</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow-md">
+       <div class="text-5xl mb-3">
+        ✅
+       </div>
+       <h4 class="text-xl font-bold mb-2 text-gray-800">معتمد ومرخص</h4>
+       <p class="text-gray-600">محاسب قانوني معتمد رسمياً</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow-md">
+       <div class="text-5xl mb-3">
+        ⚡
+       </div>
+       <h4 class="text-xl font-bold mb-2 text-gray-800">سرعة الإنجاز</h4>
+       <p class="text-gray-600">تسليم العمل في الوقت المحدد</p>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow-md">
+       <div class="text-5xl mb-3">
+        🔒
+       </div>
+       <h4 class="text-xl font-bold mb-2 text-gray-800">سرية تامة</h4>
+       <p class="text-gray-600">حماية معلوماتك بكل احترافية</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section class="gradient-bg text-white py-16 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+     <h2 class="text-4xl font-bold mb-6">تواصل معنا الآن</h2>
+     <p class="text-xl mb-10 opacity-95">نحن هنا لخدمتك وتقديم أفضل الحلول المحاسبية</p>
+     <div class="grid md:grid-cols-2 gap-8 mb-10">
+      <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
+       <div class="text-4xl mb-3">
+        📱
+       </div>
+       <h4 class="text-xl font-bold mb-2">الجوال</h4>
+       <p id="phone-number" class="text-lg" dir="ltr">+966 50 123 4567</p>
+      </div>
+      <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
+       <div class="text-4xl mb-3">
+        📧
+       </div>
+       <h4 class="text-xl font-bold mb-2">البريد الإلكتروني</h4>
+       <p id="email-address" class="text-lg">info@saeed-accounting.sa</p>
+      </div>
+     </div><button class="btn-primary bg-white text-green-700 px-10 py-4 rounded-full text-xl font-bold shadow-lg"> احجز استشارة مجانية </button>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-gray-900 text-white py-8 px-6 text-center">
+    <p class="text-lg mb-2">© 2024 سعيد عبدالله للخدمات المحاسبية</p>
+    <p class="text-gray-400">جميع الحقوق محفوظة | المملكة العربية السعودية 🇸🇦</p>
+   </footer>
+  </div>
+  <script>
+        const defaultConfig = {
+            background_color: "#1a5f3f",
+            surface_color: "#ffffff",
+            text_color: "#1f2937",
+            primary_action_color: "#1a5f3f",
+            secondary_action_color: "#059669",
+            font_family: "Cairo",
+            font_size: 16,
+            owner_name: "سعيد عبدالله",
+            tagline: "محاسب قانوني معتمد",
+            service_1_title: "المحاسبة المالية",
+            service_2_title: "الاستشارات الضريبية",
+            service_3_title: "التدقيق والمراجعة",
+            phone_number: "+966 50 123 4567",
+            email_address: "info@saeed-accounting.sa"
+        };
+
+        async function onConfigChange(config) {
+            const baseSize = config.font_size || defaultConfig.font_size;
+            const customFont = config.font_family || defaultConfig.font_family;
+            const baseFontStack = 'Cairo, sans-serif';
+            const fontFamily = `${customFont}, ${baseFontStack}`;
+            
+            document.body.style.fontFamily = fontFamily;
+            
+            const bgColor = config.background_color || defaultConfig.background_color;
+            const surfaceColor = config.surface_color || defaultConfig.surface_color;
+            const textColor = config.text_color || defaultConfig.text_color;
+            const primaryColor = config.primary_action_color || defaultConfig.primary_action_color;
+            
+            document.querySelectorAll('.gradient-bg').forEach(el => {
+                el.style.background = `linear-gradient(135deg, ${bgColor} 0%, ${bgColor}dd 100%)`;
+            });
+            
+            document.querySelectorAll('.bg-white').forEach(el => {
+                el.style.backgroundColor = surfaceColor;
+            });
+            
+            document.querySelectorAll('.text-gray-800, .text-gray-900').forEach(el => {
+                el.style.color = textColor;
+            });
+            
+            document.querySelectorAll('.btn-primary').forEach(el => {
+                el.style.color = primaryColor;
+            });
+            
+            document.querySelectorAll('.border-green-600, .border-t-4, .border-r-4').forEach(el => {
+                el.style.borderColor = primaryColor;
+            });
+            
+            document.getElementById('owner-name').textContent = config.owner_name || defaultConfig.owner_name;
+            document.getElementById('owner-name').style.fontSize = `${baseSize * 1.875}px`;
+            
+            document.getElementById('tagline').textContent = config.tagline || defaultConfig.tagline;
+            document.getElementById('tagline').style.fontSize = `${baseSize * 1.125}px`;
+            
+            document.getElementById('service-1-title').textContent = config.service_1_title || defaultConfig.service_1_title;
+            document.getElementById('service-1-title').style.fontSize = `${baseSize * 1.5}px`;
+            
+            document.getElementById('service-2-title').textContent = config.service_2_title || defaultConfig.service_2_title;
+            document.getElementById('service-2-title').style.fontSize = `${baseSize * 1.5}px`;
+            
+            document.getElementById('service-3-title').textContent = config.service_3_title || defaultConfig.service_3_title;
+            document.getElementById('service-3-title').style.fontSize = `${baseSize * 1.5}px`;
+            
+            document.getElementById('phone-number').textContent = config.phone_number || defaultConfig.phone_number;
+            document.getElementById('phone-number').style.fontSize = `${baseSize * 1.125}px`;
+            
+            document.getElementById('email-address').textContent = config.email_address || defaultConfig.email_address;
+            document.getElementById('email-address').style.fontSize = `${baseSize * 1.125}px`;
+        }
+
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [
+                    {
+                        get: () => config.background_color || defaultConfig.background_color,
+                        set: (value) => {
+                            config.background_color = value;
+                            window.elementSdk.setConfig({ background_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.surface_color || defaultConfig.surface_color,
+                        set: (value) => {
+                            config.surface_color = value;
+                            window.elementSdk.setConfig({ surface_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.text_color || defaultConfig.text_color,
+                        set: (value) => {
+                            config.text_color = value;
+                            window.elementSdk.setConfig({ text_color: value });
+                        }
+                    },
+                    {
+                        get: () => config.primary_action_color || defaultConfig.primary_action_color,
+                        set: (value) => {
+                            config.primary_action_color = value;
+                            window.elementSdk.setConfig({ primary_action_color: value });
+                        }
+                    }
+                ],
+                borderables: [],
+                fontEditable: {
+                    get: () => config.font_family || defaultConfig.font_family,
+                    set: (value) => {
+                        config.font_family = value;
+                        window.elementSdk.setConfig({ font_family: value });
+                    }
+                },
+                fontSizeable: {
+                    get: () => config.font_size || defaultConfig.font_size,
+                    set: (value) => {
+                        config.font_size = value;
+                        window.elementSdk.setConfig({ font_size: value });
+                    }
+                }
+            };
+        }
+
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ["owner_name", config.owner_name || defaultConfig.owner_name],
+                ["tagline", config.tagline || defaultConfig.tagline],
+                ["service_1_title", config.service_1_title || defaultConfig.service_1_title],
+                ["service_2_title", config.service_2_title || defaultConfig.service_2_title],
+                ["service_3_title", config.service_3_title || defaultConfig.service_3_title],
+                ["phone_number", config.phone_number || defaultConfig.phone_number],
+                ["email_address", config.email_address || defaultConfig.email_address]
+            ]);
+        }
+
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities,
+                mapToEditPanelValues
+            });
+        }
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9a5c972175bb4fea',t:'MTc2NDM2MTQ4Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
